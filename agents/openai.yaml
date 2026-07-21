@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git Rebase 提交守卫"
+  short_description: "安全同步主分支、rebase、解冲突、提交代码与推送"
+  default_prompt: "使用 $git-rebase-submit-guard 安全更新主分支并 rebase 当前分支，只处理真实冲突，验证后提交。"
